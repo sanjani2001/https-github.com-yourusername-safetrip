@@ -1,0 +1,14 @@
+# Clone repository
+git clone https://github.com/yourusername/safetrip.git
+cd safetrip
+
+# Run setup script
+chmod +x scripts/setup.sh
+./scripts/setup.sh
+
+# Configure environment variables
+# Edit backend/.env and frontend/.env
+
+# Start services
+cd backend && npm run dev
+cd ../frontend && npm run dev
